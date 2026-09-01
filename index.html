@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Arya Hafsah Nurfianta — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Muhammad Arya Hafsah Nurfianta — Software Developer (Laravel / PHP)."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ======= NAVBAR ======= -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="brand">Arya<span class="brand-dot">.</span></a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#home" data-i18n="nav.home">Home</a>
+          <a href="#about" data-i18n="nav.about">About</a>
+          <a href="#skills" data-i18n="nav.skills">Skills</a>
+          <a href="#experience" data-i18n="nav.experience">Experience</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#education" data-i18n="nav.education">Education</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+          <button
+            class="lang-toggle"
+            id="langToggle"
+            type="button"
+            aria-label="Switch language"
+          >
+            <span class="lang-opt" data-lang="en">EN</span>
+            <span class="lang-divider">/</span>
+            <span class="lang-opt" data-lang="id">ID</span>
+          </button>
+        </nav>
+        <button
+          class="hamburger"
+          id="hamburger"
+          type="button"
+          aria-label="Menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ======= HERO ======= -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-greet" data-i18n="hero.greeting">Hello, I'm</p>
+          <h1 class="hero-name">Muhammad Arya<br />Hafsah Nurfianta</h1>
+          <h2 class="hero-role">
+            <span id="typewriter"></span><span class="caret">&nbsp;</span>
+          </h2>
+          <p class="hero-tagline" data-i18n="hero.tagline">
+            Results-driven Computer Science student building scalable web
+            applications and delivering projects on time.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaWork"
+              >View My Work</a
+            >
+            <a
+              href="assets/CV_Muhammad_Arya_Hafsah_Nurfianta_Revised.pdf"
+              class="btn btn-ghost"
+              data-i18n="hero.ctaCv"
+              >Download CV</a
+            >
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="photo-frame">
+            <img src="assets/poto.jpg" alt="Muhammad Arya Hafsah Nurfianta" />
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down">
+        <span class="mouse"><span class="wheel"></span></span>
+      </a>
+    </section>
+
+    <!-- ======= ABOUT ======= -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">
+          <span data-i18n="about.title">About Me</span>
+        </h2>
+        <div class="about-grid">
+          <p class="about-text" data-i18n="about.body">
+            Results-driven Computer Science student with proven experience in
+            Laravel development, project management, and team leadership.
+            Skilled in building scalable web applications, leading
+            cross-functional teams, and delivering projects on time. Passionate
+            about system analysis, product development, and technology for
+            social impact.
+          </p>
+          <ul class="facts">
+            <li>
+              <span class="fact-key" data-i18n="about.fLocation"
+                >Location:</span
+              >
+              <span class="fact-val">Tangerang, Banten, Indonesia</span>
+            </li>
+            <li>
+              <span class="fact-key" data-i18n="about.fEmail">Email:</span>
+              <a class="fact-val" href="mailto:hafsaharya@gmail.com"
+                >hafsaharya@gmail.com</a
+              >
+            </li>
+            <li>
+              <span class="fact-key" data-i18n="about.fStudy">Study:</span>
+              <span class="fact-val" data-i18n="about.vStudy"
+                >Computer Science, UMB</span
+              >
+            </li>
+            <li>
+              <span class="fact-key" data-i18n="about.fStatus">Status:</span>
+              <span class="fact-val" data-i18n="about.vStatus"
+                >Open to internship &amp; freelance</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= SKILLS ======= -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2 class="section-title">
+          <span data-i18n="skills.title">Skills &amp; Certifications</span>
+        </h2>
+        <div class="skills-groups">
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title" data-i18n="skills.technical">
+              Technical Skills
+            </h3>
+            <div class="tags" id="technicalTags"></div>
+          </div>
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title" data-i18n="skills.soft">
+              Soft Skills
+            </h3>
+            <div class="tags" id="softTags"></div>
+          </div>
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title" data-i18n="skills.certs">
+              Certifications
+            </h3>
+            <div class="tags" id="certTags"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= EXPERIENCE ======= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section-title">
+          <span data-i18n="experience.title">Work Experience</span>
+        </h2>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- ======= PROJECTS ======= -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <h2 class="section-title">
+          <span data-i18n="projects.title">Featured Projects</span>
+        </h2>
+        <div class="project-grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- ======= EDUCATION ======= -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2 class="section-title">
+          <span data-i18n="education.title">Education</span>
+        </h2>
+        <div class="edu-grid" id="eduGrid"></div>
+      </div>
+    </section>
+
+    <!-- ======= LEADERSHIP ======= -->
+    <section class="section section-alt" id="leadership">
+      <div class="container">
+        <h2 class="section-title">
+          <span data-i18n="leadership.title"
+            >Leadership &amp; Organizations</span
+          >
+        </h2>
+        <div class="lead-grid" id="leadGrid"></div>
+      </div>
+    </section>
+
+    <!-- ======= CONTACT ======= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title">
+          <span data-i18n="contact.title">Get In Touch</span>
+        </h2>
+        <p class="contact-text" data-i18n="contact.body">
+          I'm currently open to internship, freelance, and collaboration
+          opportunities. Feel free to reach out — I usually reply within a day.
+        </p>
+        <div class="contact-links">
+          <a class="contact-card" href="mailto:hafsaharya@gmail.com">
+            <span class="contact-icon">@</span>
+            <span class="contact-label" data-i18n="contact.email">Email</span>
+            <span class="contact-value">hafsaharya@gmail.com</span>
+          </a>
+          <a
+            class="contact-card"
+            href="https://www.linkedin.com/in/arya-hafsah"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="contact-icon">in</span>
+            <span class="contact-label" data-i18n="contact.linkedin"
+              >LinkedIn</span
+            >
+            <span class="contact-value">linkedin.com/in/arya-hafsah</span>
+          </a>
+          <a class="contact-card" href="wa.me/+6285745179752">
+            <span class="contact-icon">+</span>
+            <span class="contact-label" data-i18n="contact.phone">Phone</span>
+            <span class="contact-value">+62 857 4517 9752</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>
+        © <span id="year"></span> Muhammad Arya Hafsah Nurfianta ·
+        <span data-i18n="footer.built"
+          >Built with HTML, CSS &amp; JavaScript</span
+        >
+      </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

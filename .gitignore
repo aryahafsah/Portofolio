@@ -1,0 +1,5 @@
+# Foto pribadi - jangan di-upload
+assets/*.jpg
+assets/*.jpeg
+assets/*.png
+assets/*.gif
