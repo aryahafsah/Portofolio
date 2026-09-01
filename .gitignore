@@ -1,5 +1,6 @@
-# Foto pribadi - jangan di-upload
-assets/*.jpg
+# Foto pribadi yang tidak terpakai - jangan di-upload
+assets/IMG_0691.jpg
+assets/photo.jpg
 assets/*.jpeg
 assets/*.png
 assets/*.gif
